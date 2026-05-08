@@ -1,4 +1,4 @@
-
+Enhance Asana for macOS with Asana for macOS smart Macro: note encryption & auto-sync, the #1 macro. Includes note encryption and auto-sync for a smoother experience.
 
 
 
